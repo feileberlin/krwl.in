@@ -25189,7 +25189,73 @@
       "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/online-1001-fotos-auf-dem-smartphone-so-ordnen-und-verwalten-sie-das-chaos/-strukturiert-vorgehen-fotos-finden-uebertragen-verwalten-sortieren-anpassen/31AH370024",
       "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/online-1001-fotos-auf-dem-smartphone-so-ordnen-und-verwalten-sie-das-chaos/-strukturiert-vorgehen-fotos-finden-uebertragen-verwalten-sortieren-anpassen/31AH370024",
       "tags": []
+    },
+    {
+      "id": "vhs_0da4d4cd4852",
+      "title": "Deutsche Grammatik \u00fcben und verbessernAbendkurs",
+      "teaser": "In diesem Kurs werden die grundlegenden Prinzipien der deutschen Grammatik auf dem Niveau B1/B2 vermittelt.",
+      "description": "In diesem Kurs werden die grundlegenden Prinzipien der deutschen Grammatik auf dem Niveau B1/B2 vermittelt. Durch praxisorientierte \u00dcbungen und interaktive Lernmethoden trainieren Sie aktiv ihre sprachlichen F\u00e4higkeiten. Der Kurs legt besonderen Wert auf die Anwendung der Grammatik im Alltag und Berufsleben.",
+      "location": {
+        "name": "UhrVHS",
+        "address": "Ludwigstra\u00dfe 7, Hof",
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": false,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2026-12-10T18:00:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/deutsche-grammatik-ueben-und-verbessern/abendkurs/31AH402703",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/deutsche-grammatik-ueben-und-verbessern/abendkurs/31AH402703",
+      "tags": []
+    },
+    {
+      "id": "vhs_22a280f17c5a",
+      "title": "Effizientes Arbeiten mit OneNote - onlineMehr Struktur und Produktivit\u00e4t mit Microsoft OneNote \u2013 Tipps & Tricks f\u00fcr den Alltag",
+      "teaser": "Microsoft OneNote ist weit mehr als nur ein digitales Notizbuch \u2013 es ist ein leistungsstarkes Tool zur Organisation von Informationen, Ideen und Projekten.",
+      "description": "Microsoft OneNote ist weit mehr als nur ein digitales Notizbuch \u2013 es ist ein leistungsstarkes Tool zur Organisation von Informationen, Ideen und Projekten. In dieser praxisnahen Online-Schulung erfahren Sie, wie Sie OneNote optimal nutzen, um Notizen effizient zu verwalten, Wissen \u00fcbersichtlich zu strukturieren und den Arbeitsalltag zu erleichtern. Erlernen Sie Methoden zur systematischen Dokumentation, zur Zusammenarbeit im Team und zur Verkn\u00fcpfung mit anderen Office-Anwendungen. Egal ob f\u00fcr di",
+      "location": {
+        "name": "UhrOnline",
+        "address": null,
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": true,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2026-12-10T18:00:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/effizientes-arbeiten-mit-onenote-online/mehr-struktur-und-produktivitaet-mit-microsoft-onenote-tipps-tricks-fuer-den-alltag/31AH370019",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/effizientes-arbeiten-mit-onenote-online/mehr-struktur-und-produktivitaet-mit-microsoft-onenote-tipps-tricks-fuer-den-alltag/31AH370019",
+      "tags": []
+    },
+    {
+      "id": "vhs_042beeaa6165",
+      "title": "Instagram Reels \u2013 Reichweite aufbauen durch kurze VideosOnline-Kurs",
+      "teaser": "Wer auf Instagram sichtbar werden m\u00f6chte, kommt an Reels kaum vorbei.",
+      "description": "Wer auf Instagram sichtbar werden m\u00f6chte, kommt an Reels kaum vorbei. Kurze Videoformate werden von der Plattform besonders stark ausgespielt und bieten die Chance, neue Zielgruppen zu erreichen \u2013 weit \u00fcber die bestehenden Follower hinaus. In diesem Kurs lernen Sie, wie Reels aufgebaut sind und warum sie so erfolgreich performen.",
+      "location": {
+        "name": "UhrOnline",
+        "address": null,
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": true,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2026-12-10T18:00:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/instagram-reels-reichweite-aufbauen-durch-kurze-videos/online-kurs/31AH370028",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/instagram-reels-reichweite-aufbauen-durch-kurze-videos/online-kurs/31AH370028",
+      "tags": []
     }
   ],
-  "last_scraped": "2026-12-01T05:17:37.639017"
+  "last_scraped": "2026-12-01T20:07:08.173724"
 }
