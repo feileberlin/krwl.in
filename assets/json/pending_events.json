@@ -25475,7 +25475,73 @@
       "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/webinar-excel-basic/31AH313064",
       "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/webinar-excel-basic/31AH313064",
       "tags": []
+    },
+    {
+      "id": "vhs_0498bd039b8c",
+      "title": "KlangmeditationWorkshop 5",
+      "teaser": "G\u00f6nne dir eine kleine Auszeit vom Alltag und tauche ein in die wohltuende Welt der Kl\u00e4nge. Die sanften T\u00f6ne der tibetischen Klangschalen laden dich dazu ein, loszulassen und in deine Mitte zu kommen.",
+      "description": "G\u00f6nne dir eine kleine Auszeit vom Alltag und tauche ein in die wohltuende Welt der Kl\u00e4nge. Die sanften T\u00f6ne der tibetischen Klangschalen laden dich dazu ein, loszulassen und in deine Mitte zu kommen. Stress darf sich l\u00f6sen - innere Ruhe kann entstehen. Die wohltuenden Schwingungen bringen K\u00f6rper, Geist & Seele in Einklang, f\u00f6rdern einen Zustand tiefer Entspannung und schaffen eine gute Grundlage f\u00fcr innere Balance und Ausgeglichenheit.",
+      "location": {
+        "name": "UhrVHS",
+        "address": "Ludwigstra\u00dfe 7, Hof",
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": false,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2026-12-12T17:00:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/klangmeditation/workshop-5/31AH501625",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/klangmeditation/workshop-5/31AH501625",
+      "tags": []
+    },
+    {
+      "id": "vhs_b7e0e49b8869",
+      "title": "Webinar \u201eKI im Alltag\u201c",
+      "teaser": "KI-Anwendungen haben l\u00e4ngst Einzug in unserem Arbeitsalltag gehalten, und sind nach dem Internet die gr\u00f6\u00dfte Revolution der Neuzeit.",
+      "description": "KI-Anwendungen haben l\u00e4ngst Einzug in unserem Arbeitsalltag gehalten, und sind nach dem Internet die gr\u00f6\u00dfte Revolution der Neuzeit. Dieses Webinar bietet Ihnen einen umfassenden \u00dcberblick dar\u00fcber, was KI ist, und wie k\u00fcnstliche Intelligenz (KI) den modernen Arbeitsplatz transformiert und Mitarbeiter*innen dabei unterst\u00fctzt, effizienter und kreativer zu arbeiten - auch im privaten Bereich. Erledigen Sie schneller Ihre Aufgaben, z. B. bei der Erstellung und beim Verfassen von Texten bis hin zur Nu",
+      "location": {
+        "name": "UhrOnline",
+        "address": null,
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": true,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2026-12-13T10:30:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/webinar-ki-im-alltag/31AH311072",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/webinar-ki-im-alltag/31AH311072",
+      "tags": []
+    },
+    {
+      "id": "vhs_ad0bc1dcc828",
+      "title": "Online-Seminar: St\u00e4rke, Selbstvertrauen, \u00dcberzeugungskraft und Durchsetzungsverm\u00f6gen",
+      "teaser": "F\u00e4llt es Ihnen manchmal schwer, Forderungen durchzusetzen, im Mittelpunkt zu stehen, \u201enein\u201c zu sagen oder die eigenen F\u00e4higkeiten ins rechte Licht zu r\u00fccken? Mangelndes Selbstvertrauen kann eine Ursac...",
+      "description": "F\u00e4llt es Ihnen manchmal schwer, Forderungen durchzusetzen, im Mittelpunkt zu stehen, \u201enein\u201c zu sagen oder die eigenen F\u00e4higkeiten ins rechte Licht zu r\u00fccken? Mangelndes Selbstvertrauen kann eine Ursache sein: Sie erhalten oft nicht das, was Sie wollen. Sie werden von anderen \u00fcberholt und \u00e4rgern sich oft im Nachhinein \u00fcber sich selbst.",
+      "location": {
+        "name": "UhrOnline",
+        "address": null,
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": true,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2026-12-14T18:30:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/online-seminar-staerke-selbstvertrauen-ueberzeugungskraft-und-durchsetzungsvermoegen/31AH270215",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/online-seminar-staerke-selbstvertrauen-ueberzeugungskraft-und-durchsetzungsvermoegen/31AH270215",
+      "tags": []
     }
   ],
-  "last_scraped": "2026-12-02T12:45:38.508145"
+  "last_scraped": "2026-12-03T01:16:51.090511"
 }
