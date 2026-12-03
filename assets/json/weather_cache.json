@@ -1,11 +1,11 @@
 {
   "location_South Pole": {
-    "timestamp": "2026-12-02T12:46:01.290488",
+    "timestamp": "2026-12-03T01:17:48.592988",
     "data": {
-      "dresscode": "heavy winter coat",
-      "temperature": "-1°C",
+      "dresscode": "remind the weather",
+      "temperature": "?°C",
       "location": "South Pole",
-      "timestamp": "2026-12-02T12:46:01.290353"
+      "timestamp": "2026-12-03T01:17:48.592834"
     }
   }
 }
