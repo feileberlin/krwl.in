@@ -25783,7 +25783,29 @@
       "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/online-seminar-motivieren-delegieren-kritisieren/erfolgsfaktoren-der-fuehrungskraft/31AH270224",
       "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/online-seminar-motivieren-delegieren-kritisieren/erfolgsfaktoren-der-fuehrungskraft/31AH270224",
       "tags": []
+    },
+    {
+      "id": "vhs_97fd1fba6ce6",
+      "title": "Abschlusskonzert & Projektpr\u00e4sentation: \"ANGEKOMMEN! \u2013 Stimmen der Vielfalt\"Abschlussveranstaltung",
+      "teaser": "Die Abschlussveranstaltung des Projekts \u201eANGEKOMMEN! \u2013 Zugewanderte verstehen Hochfranken\u201c bildet den feierlichen Abschluss eines dreij\u00e4hrigen interkulturellen Projekts.",
+      "description": "Die Abschlussveranstaltung des Projekts \u201eANGEKOMMEN! \u2013 Zugewanderte verstehen Hochfranken\u201c bildet den feierlichen Abschluss eines dreij\u00e4hrigen interkulturellen Projekts.",
+      "location": {
+        "name": "UhrVHS",
+        "address": "Ludwigstra\u00dfe 7, Hof\u200b, ...",
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": false,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2026-12-17T16:00:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/abschlusskonzert-projektpraesentation-angekommen-stimmen-der-vielfalt/abschlussveranstaltung/31AA929134",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/abschlusskonzert-projektpraesentation-angekommen-stimmen-der-vielfalt/abschlussveranstaltung/31AA929134",
+      "tags": []
     }
   ],
-  "last_scraped": "2026-12-08T03:53:29.877092"
+  "last_scraped": "2026-12-08T13:47:45.387019"
 }
