@@ -25629,7 +25629,161 @@
       "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/yoga-fuer-die-wirbelsaeule/kurs-3/31AH501128",
       "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/yoga-fuer-die-wirbelsaeule/kurs-3/31AH501128",
       "tags": []
+    },
+    {
+      "id": "vhs_14d7432be962",
+      "title": "\"zusammen digital\" - Beratungstheke",
+      "teaser": "\"zusammen digital\" - Beratungstheke am 16.12.",
+      "description": "\"zusammen digital\" - Beratungstheke am 16.12.2026 14:00",
+      "location": {
+        "name": "UhrVHS",
+        "address": "Ludwigstra\u00dfe 7, Hof",
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": false,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2026-12-16T14:00:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/zusammen-digital-beratungstheke/31AA904222",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/zusammen-digital-beratungstheke/31AA904222",
+      "tags": []
+    },
+    {
+      "id": "vhs_6f8ff27c53fd",
+      "title": "VHS Smartphone-StammtischNaila",
+      "teaser": "Smartphone, Tablet und Co. bereiten in der Praxis immer wieder Probleme. Die konkreten Anforderungen lassen sich gemeinsam besser l\u00f6sen und daher bieten diese Treffen an, um Hilfe anzubieten.",
+      "description": "Smartphone, Tablet und Co. bereiten in der Praxis immer wieder Probleme. Die konkreten Anforderungen lassen sich gemeinsam besser l\u00f6sen und daher bieten diese Treffen an, um Hilfe anzubieten. Idealerweise helfen sich die Teilnehmenden untereinander und entsprechen dem \u201eStammtisch-Gedanken\u201c. Wir laden Sie herzlich ein, Teil der Gemeinschaft zu werden.",
+      "location": {
+        "name": "UhrStadtbibliothek im Forum",
+        "address": "Bachstra\u00dfe 1, Naila",
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": false,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2026-12-17T14:00:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/vhs-smartphone-stammtisch/naila/31AA904205",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/vhs-smartphone-stammtisch/naila/31AA904205",
+      "tags": []
+    },
+    {
+      "id": "vhs_c9c2f766bcc7",
+      "title": "Wer hat Lust auf \"Mensch-\u00e4rgere-dich-nicht\"?Naila",
+      "teaser": "Wir laden Sie herzlich zum Spieleabend nach Naila ein. Wir haben eine gro\u00dfe Tasche mit Spielm\u00f6glichkeiten dabei.",
+      "description": "Wir laden Sie herzlich zum Spieleabend nach Naila ein. Wir haben eine gro\u00dfe Tasche mit Spielm\u00f6glichkeiten dabei. Wer Zuhause ein Lieblingsspiel hat, sollte das unbedingt mitbringen und allen anderen in die Spielregeln einweisen.",
+      "location": {
+        "name": "UhrStadtbibliothek im Forum",
+        "address": "Bachstra\u00dfe 1, Naila",
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": false,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2026-12-17T15:30:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/wer-hat-lust-auf-mensch-aergere-dich-nicht/naila/31AA904112",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/wer-hat-lust-auf-mensch-aergere-dich-nicht/naila/31AA904112",
+      "tags": []
+    },
+    {
+      "id": "vhs_7a3e21279719",
+      "title": "VHS Smartphone-StammtischIssigau",
+      "teaser": "Smartphone, Tablet und Co. bereiten in der Praxis immer wieder Probleme.",
+      "description": "Smartphone, Tablet und Co. bereiten in der Praxis immer wieder Probleme. Die konkreten Anforderungen lassen sich gemeinsam besser l\u00f6sen und daher bieten wir regelm\u00e4\u00dfige Treffen an, um Hilfe anzubieten. Idealerweise helfen sich die Teilnehmenden untereinander und entsprechen dem \u201eStammtisch-Gedanken\u201c. Wir laden Sie herzlich ein, Teil der Gemeinschaft zu werden.",
+      "location": {
+        "name": "UhrVFL Issigau 1921 e. V.",
+        "address": "Schulstr. 2, 95188 Issigau",
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": false,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2026-12-17T17:30:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/vhs-smartphone-stammtisch/issigau/31AA904236",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/vhs-smartphone-stammtisch/issigau/31AA904236",
+      "tags": []
+    },
+    {
+      "id": "vhs_8cab36a7f9ce",
+      "title": "Abschlusskonzert & Projektpr\u00e4sentation: \"ANGEKOMMEN! \u2013 Stimmen der Vielfalt\"Abschlussveranstaltung",
+      "teaser": "Die Abschlussveranstaltung des Projekts \u201eANGEKOMMEN! \u2013 Zugewanderte verstehen Hochfranken\u201c bildet den feierlichen Abschluss eines dreij\u00e4hrigen interkulturellen Projekts.",
+      "description": "Die Abschlussveranstaltung des Projekts \u201eANGEKOMMEN! \u2013 Zugewanderte verstehen Hochfranken\u201c bildet den feierlichen Abschluss eines dreij\u00e4hrigen interkulturellen Projekts.",
+      "location": {
+        "name": "UhrVHS",
+        "address": "Ludwigstra\u00dfe 7, Hof\u200b, ...",
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": false,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2026-12-17T18:00:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/abschlusskonzert-projektpraesentation-angekommen-stimmen-der-vielfalt/abschlussveranstaltung/31AA929134",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/abschlusskonzert-projektpraesentation-angekommen-stimmen-der-vielfalt/abschlussveranstaltung/31AA929134",
+      "tags": []
+    },
+    {
+      "id": "vhs_23782ec923a5",
+      "title": "Online-Seminar: Gewaltfreie Kommunikation: Der Schl\u00fcssel zu mehr Verst\u00e4ndnis und weniger Streit",
+      "teaser": "Worte k\u00f6nnen Br\u00fccken bauen oder Gr\u00e4ben vertiefen \u2013 mit gewaltfreier Kommunikation (GFK) lernen Sie, wertsch\u00e4tzend und zugleich klar zu kommunizieren.",
+      "description": "Worte k\u00f6nnen Br\u00fccken bauen oder Gr\u00e4ben vertiefen \u2013 mit gewaltfreier Kommunikation (GFK) lernen Sie, wertsch\u00e4tzend und zugleich klar zu kommunizieren. Dieses Seminar bietet Ihnen die M\u00f6glichkeit, die Grundlagen der GFK zu entdecken und sofort in die Praxis umzusetzen.",
+      "location": {
+        "name": "UhrOnline",
+        "address": null,
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": true,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2026-12-17T18:30:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/online-seminar-gewaltfreie-kommunikation-der-schluessel-zu-mehr-verstaendnis-und-weniger-streit/31AH270492",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/online-seminar-gewaltfreie-kommunikation-der-schluessel-zu-mehr-verstaendnis-und-weniger-streit/31AH270492",
+      "tags": []
+    },
+    {
+      "id": "vhs_2f042d486e05",
+      "title": "Online-Seminar: Motivieren - Delegieren - KritisierenErfolgsfaktoren der F\u00fchrungskraft",
+      "teaser": "F\u00fchrungskr\u00e4fte stehen heute unter starkem Erfolgsdruck.",
+      "description": "F\u00fchrungskr\u00e4fte stehen heute unter starkem Erfolgsdruck. Dieses Seminar setzt an drei Erfolgsfaktoren an:",
+      "location": {
+        "name": "UhrOnline",
+        "address": null,
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": true,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2026-12-18T18:30:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/online-seminar-motivieren-delegieren-kritisieren/erfolgsfaktoren-der-fuehrungskraft/31AH270224",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/online-seminar-motivieren-delegieren-kritisieren/erfolgsfaktoren-der-fuehrungskraft/31AH270224",
+      "tags": []
     }
   ],
-  "last_scraped": "2026-12-07T12:21:38.274907"
+  "last_scraped": "2026-12-08T03:53:29.877092"
 }
