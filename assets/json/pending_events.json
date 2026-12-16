@@ -26377,7 +26377,29 @@
       "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/onenote-organisiert-und-effizient-arbeiten/32AH313021",
       "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/onenote-organisiert-und-effizient-arbeiten/32AH313021",
       "tags": []
+    },
+    {
+      "id": "vhs_c446a35e124a",
+      "title": "Word kompakt \u2013 Der einfache Einstieg in die Textverarbeitung",
+      "teaser": "In diesem kompakten Grundlagenkurs lernen Sie Schritt f\u00fcr Schritt den sicheren Umgang mit kennen.",
+      "description": "In diesem kompakten Grundlagenkurs lernen Sie Schritt f\u00fcr Schritt den sicheren Umgang mit kennen. Der Kurs richtet sich an alle, die bisher wenig oder keine Erfahrung mit Textverarbeitung haben und Dokumente professionell erstellen m\u00f6chten.",
+      "location": {
+        "name": "UhrFabrikzeile 21 (Hoftex Group)",
+        "address": "95028 Hof",
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": false,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2027-06-02T18:15:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/word-kompakt-der-einfache-einstieg-in-die-textverarbeitung/32AH313012",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/word-kompakt-der-einfache-einstieg-in-die-textverarbeitung/32AH313012",
+      "tags": []
     }
   ],
-  "last_scraped": "2026-12-15T11:45:52.488658"
+  "last_scraped": "2026-12-16T07:13:56.254621"
 }
