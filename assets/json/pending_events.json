@@ -26421,7 +26421,29 @@
       "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/zertifizierung-leicht-gemacht-anerkannte-zertifikate-mit-kleinem-budget-und-schlankem-aufwand/kostenfreie-und-guenstige-zertifizierungswege-fuer-unternehmen-kommunen-und-oeffentliche-einrichtungen-mit-realistischen-aufwandsabschaetzungen-und-kostenbeispielen/32AH240000",
       "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/zertifizierung-leicht-gemacht-anerkannte-zertifikate-mit-kleinem-budget-und-schlankem-aufwand/kostenfreie-und-guenstige-zertifizierungswege-fuer-unternehmen-kommunen-und-oeffentliche-einrichtungen-mit-realistischen-aufwandsabschaetzungen-und-kostenbeispielen/32AH240000",
       "tags": []
+    },
+    {
+      "id": "vhs_776c92a3fe26",
+      "title": "Wer hat Lust auf \"Mensch-\u00e4rgere-dich-nicht\"?Naila",
+      "teaser": "Wir laden Sie herzlich zum Spieleabend nach Naila ein. Wir haben eine gro\u00dfe Tasche mit Spielm\u00f6glichkeiten dabei.",
+      "description": "Wir laden Sie herzlich zum Spieleabend nach Naila ein. Wir haben eine gro\u00dfe Tasche mit Spielm\u00f6glichkeiten dabei. Wer Zuhause ein Lieblingsspiel hat, sollte das unbedingt mitbringen und allen anderen in die Spielregeln einweisen.",
+      "location": {
+        "name": "UhrStadtbibliothek im Forum",
+        "address": "Bachstra\u00dfe 1, Naila",
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": false,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2027-01-21T15:30:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/wer-hat-lust-auf-mensch-aergere-dich-nicht/naila/32AA904113",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/wer-hat-lust-auf-mensch-aergere-dich-nicht/naila/32AA904113",
+      "tags": []
     }
   ],
-  "last_scraped": "2026-12-16T22:26:49.312992"
+  "last_scraped": "2026-12-18T15:01:48.544523"
 }
