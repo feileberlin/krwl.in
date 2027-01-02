@@ -26905,7 +26905,29 @@
       "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/yoga-am-abend/kurs-3-auch-online/31SW501103",
       "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/yoga-am-abend/kurs-3-auch-online/31SW501103",
       "tags": []
+    },
+    {
+      "id": "vhs_2a7169824e52",
+      "title": "Energy DanceKurs 3",
+      "teaser": "Hast Du Lust auf Rhythmus, Bewegung und Musik? M\u00f6chten Du im Kopf abschalten und energievoll deinen K\u00f6rper erleben? Energy Dance f\u00fchrt Dich in vielf\u00e4ltige Bewegungsabl\u00e4ufe, denen man leicht und m\u00fchelo...",
+      "description": "Hast Du Lust auf Rhythmus, Bewegung und Musik? M\u00f6chten Du im Kopf abschalten und energievoll deinen K\u00f6rper erleben? Energy Dance f\u00fchrt Dich in vielf\u00e4ltige Bewegungsabl\u00e4ufe, denen man leicht und m\u00fchelos folgen kann, ohne Schrittfolgen zu lernen oder Takte zu z\u00e4hlen. Ein rhythmisch-dynamischer Fitness- und Gesundheitssport mit abwechslungsreicher, motivierender Musik. Dabei kann jeder selbst die Intensit\u00e4t der Bewegung bestimmen und jeder kann mitmachen.",
+      "location": {
+        "name": "UhrPhilipp-Wolfrum-Haus",
+        "address": "Marktplatz 17, 95131 Schwarzenbach a.Wald",
+        "lat": 50.3167,
+        "lon": 11.9167,
+        "address_hidden": false,
+        "needs_review": false,
+        "resolution_method": null
+      },
+      "start_time": "2027-01-13T19:30:00",
+      "end_time": null,
+      "category": "education",
+      "status": "pending",
+      "source": "https://www.vhshoferland.de/kurs/last-minute-kurse/energy-dance/kurs-3/31SW502306",
+      "url": "https://www.vhshoferland.de/kurs/last-minute-kurse/energy-dance/kurs-3/31SW502306",
+      "tags": []
     }
   ],
-  "last_scraped": "2026-12-31T03:03:20.818500"
+  "last_scraped": "2027-01-02T03:02:53.007736"
 }
